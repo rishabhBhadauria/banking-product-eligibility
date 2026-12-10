@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: eligibility
+server:
+  servlet:
+    context-path: /eligibility
