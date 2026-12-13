@@ -8,8 +8,9 @@ import org.springframework.stereotype.Service;
 @Service
 public class EligibilityImpl implements Eligibility {
     @Override
-    public EligibilityResponseDTO getProductEligibility(String productType) {
+    public EligibilityResponseDTO getProductEligibility(String productType, String productSubType) {
         System.out.println("Product : "+ productType);
+        System.out.println("Product : "+ productSubType);
          EligibilityResponseDTO res = new EligibilityResponseDTO();
          res.setIsEligible(true);
          return res;
